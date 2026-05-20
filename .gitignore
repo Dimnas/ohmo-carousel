@@ -1,0 +1,4 @@
+renders/
+output/
+*.pyc
+__pycache__/
